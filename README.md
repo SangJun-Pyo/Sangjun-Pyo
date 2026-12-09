@@ -2,8 +2,11 @@
 
 <img src="pond/pond.svg" width="100%" alt="Koi pond drawn from my GitHub activity: one koi per top language, lily pads for months, my contribution year on the pond floor" />
 
-데이터·금융·AI 문제를 직접 구조화하고, **실제로 돌아가는 서비스**로 만듭니다.
-분석에서 끝내지 않고 배포·검증·기록까지 남기는 방식으로 일합니다.
+데이터·금융·AI의 교차점에서 문제를 발견하고, **검증 가능한 시스템**으로 해결합니다.
+
+통계적 분석과 금융 도메인 이해를 바탕으로 문제 정의부터 시스템 설계, 구현, 배포 및 검증까지 직접 수행합니다.
+
+**Applied Statistics · FinTech MBA · AI & Financial Infrastructure**
 
 ---
 
@@ -25,6 +28,20 @@ NHTSA 신고 **93만 건** 적재 · **7,502건** LLM 분류 · 자동 검사 25
 </td>
 <td width="50%" valign="top">
 
+### 🔐 DeliveryLedger
+AI 에이전트 간 데이터 거래에서 **결제 완료와 데이터 전달 사이의 검증 공백**을 다루는 금융 인프라 프로토타입. 결제 전 해시 커밋, 암호화된 온체인 게시, 구매자 측 복호화 증명을 연결해 제3자가 약속과 게시 내용의 일치 여부를 검증.
+
+**HSP QA·Sepolia USDC 테스트넷 결제 2개 시나리오** · HSK Chain 테스트넷 기록 · 결정론적 판정 엔진
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-555555?style=flat-square) ![HSK Chain](https://img.shields.io/badge/HSK_Chain-555555?style=flat-square)
+
+[Demo](https://deliveryledger.markovgames.com) · [Repo](https://github.com/SangJun-Pyo/deliveryledger) · [DoraHacks](https://dorahacks.io/build/52826)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🍷 비싼 와인은 진짜 맛있을까?
 와인 리뷰 **약 11만 건**으로 가격·산지·품종이 평점을 얼마나 설명하는지 분석하고, 예산 안에서 모델로 고르는 게 "제일 비싼 것 고르기"보다 나은지 검증한 ML 프로젝트.
 
@@ -37,8 +54,6 @@ XGBoost R² **0.50** · 90점 이상 분류 AUC **0.857** · $30 예산 시뮬�
 [Repo](https://github.com/SangJun-Pyo/SKKU_ML_Project) · [Colab](https://colab.research.google.com/github/SangJun-Pyo/SKKU_ML_Project/blob/main/notebooks/wine_stats_colab.ipynb)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🧭 MyAiScore
@@ -51,28 +66,8 @@ LLM 호출·코드 실행 없이 **결정론적 분석** · 근거 파일 경로
 [Demo](https://myaiscore-production.up.railway.app/) · [Repo](https://github.com/SangJun-Pyo/MyAiScore)
 
 </td>
-<td width="50%" valign="top">
-
-### 🃏 PocketMeta
-포켓몬 TCG Pocket의 **메타·티어 통계**를 보여주는 사이트. 기획부터 배포·운영까지 혼자 맡고 있는 라이브 서비스.
-
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![Status](https://img.shields.io/badge/status-live-2ea44f?style=flat-square)
-
-[Site](https://pocketmeta.app)
-
-</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 📈 Markov-Trade
-기대값·리스크·시나리오·복기 구조로 매매 판단을 재설계한 트레이딩 분석 시스템. **Claude Tool Use 차트 에이전트**, Monte Carlo 시뮬레이션, 매매 일지 분석 포함.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-
-[Repo](https://github.com/SangJun-Pyo/Markov-Trade)
-
-</td>
 <td width="50%" valign="top">
 
 ### 💎 TRUVE
@@ -83,8 +78,28 @@ XRPL 기반 가상자산 기부 인프라. **Xaman 결제 → Evidence Package �
 [Demo](https://truve.pages.dev/) · [Repo](https://github.com/SangJun-Pyo/Truve_prototype)
 
 </td>
+<td width="50%" valign="top">
+
+### 📈 Markov-Trade
+기대값·리스크·시나리오·복기 구조로 매매 판단을 재설계한 트레이딩 분석 시스템. **Claude Tool Use 차트 에이전트**, Monte Carlo 시뮬레이션, 매매 일지 분석 포함.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+
+[Repo](https://github.com/SangJun-Pyo/Markov-Trade)
+
+</td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+### 🃏 PocketMeta
+포켓몬 TCG Pocket의 **메타·티어 통계**를 보여주는 사이트. 기획부터 배포·운영까지 혼자 맡고 있는 라이브 서비스.
+
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![Status](https://img.shields.io/badge/status-live-2ea44f?style=flat-square)
+
+[Site](https://pocketmeta.app)
+
+</td>
 <td width="50%" valign="top">
 
 ### 📊 KOSIS_V2
@@ -95,16 +110,13 @@ KOSIS API 공공통계 수집 배치를 **Streamlit 운영 콘솔**로 리뉴얼
 [Repo](https://github.com/SangJun-Pyo/KOSIS_V2)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+</table>
 
-### 🗂 More
+### 🗂 Other Projects
 - **VeriYeon** — DID/VC 기반 선택적 공개 신원 확인 매칭 프로토타입 · [Repo](https://github.com/SangJun-Pyo/VeriYeon)
 - **FANFI** — 음악 감상·팬 활동·토큰·NFT를 연결한 Web3 팬 이코노미 실험 · [Demo](https://fanfi-v1.pages.dev/)
 - **Robprofile** — Roblox API 기반 유저·게임 정보 시각화 웹 서비스 · [Web](https://Robprofile.com/)
-
-</td>
-</tr>
-</table>
 
 <details>
 <summary><b>EarlySignal 더 보기</b></summary>
@@ -114,6 +126,20 @@ KOSIS API 공공통계 수집 배치를 **Streamlit 운영 콘솔**로 리뉴얼
 - 직전 12개월 평균 대비 **Poisson 상측 확률 p<0.001** 규칙으로 차종-월 경보
 - 경보 선택 → 원문 인용·제외 → 조사 요청서 저장을 한 흐름으로 연결, 판단은 사람이 내림
 - 조사 사례 백테스트와 미래 데이터 차단 검증, 한계와 미검증 항목을 README에 그대로 공개
+</details>
+
+<details>
+<summary><b>DeliveryLedger 더 보기</b></summary>
+
+- 온체인 자금 흐름만으로 정상 재판매와 미전달 거래를 구분하기 어려운 문제에서 출발
+- 결제 전 데이터 해시 커밋과 결제 후 암호화된 온체인 게시 구조 구현
+- EIP-712 전자서명, ECDH·AES-256-GCM 암호화, Chaum–Pedersen DLEQ 증명 활용
+- 판매자 협조나 구매자 개인키 공개 없이 분쟁 대상 거래의 게시 내용을 공개하고 약속과의 불일치를 제3자가 검증
+- 결정론적 규칙 엔진, EvidenceRegistry, 브라우저 기반 증빙 검증 구현
+- HSP QA에서 Sepolia USDC로 정상·내용 불일치 2개 시나리오의 송금을 확인하고 HSK Chain 테스트넷에 기록. 나머지 시나리오와 실시간 Lab 결제는 모의 결제
+- 데이터 품질·실제 열람 여부·결제 최종성을 보장하지 않으며, 암호학적 구현은 외부 감사 전 단계
+- HSK Chain Horizon Hackathon Seoul · Team FinVibe
+
 </details>
 
 <details>
