@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
-<title>SangJun-Pyo koi pond: TypeScript, Python, JavaScript, Solidity koi; 3,132 contributions in the last year</title>
+<title>SangJun-Pyo koi pond: TypeScript, Python, JavaScript, Solidity koi; 3,165 contributions in the last year</title>
 <defs><radialGradient id="water" cx=".45" cy=".4" r=".8"><stop offset="0" stop-color="#14606d"/><stop offset=".55" stop-color="#0b3f4a"/><stop offset="1" stop-color="#05232b"/></radialGradient><radialGradient id="caustic"><stop offset="0" stop-color="#bff6ff" stop-opacity=".16"/><stop offset="1" stop-color="#bff6ff" stop-opacity="0"/></radialGradient><radialGradient id="pad" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#5fb36a"/><stop offset="1" stop-color="#23663a"/></radialGradient><filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3"/></filter><filter id="padshadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.2"/></filter><clipPath id="pondclip"><rect x="14" y="14" width="600" height="292" rx="26"/></clipPath></defs>
 <rect x="1" y="1" width="898" height="318" rx="18" fill="#0a0f12" stroke="#1d2a30"/>
 <g clip-path="url(#pondclip)">
@@ -374,7 +374,8 @@
 <rect x="570" y="242" width="8" height="8" rx="2.4" fill="#ffffff" opacity=".05"><title>2026-12-08: 0 contributions</title></rect>
 <rect x="570" y="252" width="8" height="8" rx="2.4" fill="#0e4429" opacity="1"><title>2026-12-09: 22 contributions</title></rect>
 <rect x="570" y="262" width="8" height="8" rx="2.4" fill="#006d32" opacity="1"><title>2026-12-10: 43 contributions</title></rect>
-<rect x="570" y="272" width="8" height="8" rx="2.4" fill="#006d32" opacity="1"><title>2026-12-11: 41 contributions</title></rect>
+<rect x="570" y="272" width="8" height="8" rx="2.4" fill="#006d32" opacity="1"><title>2026-12-11: 42 contributions</title></rect>
+<rect x="570" y="282" width="8" height="8" rx="2.4" fill="#006d32" opacity="1"><title>2026-12-12: 32 contributions</title></rect>
 </g>
 <ellipse cx="350.82" cy="204.98" rx="108.83" ry="61.95" fill="url(#caustic)"><animateTransform attributeName="transform" type="translate" values="0 0;29.37 9.39;0 0" dur="17.26s" repeatCount="indefinite"/></ellipse>
 <ellipse cx="388.58" cy="205.28" rx="91.32" ry="58.13" fill="url(#caustic)"><animateTransform attributeName="transform" type="translate" values="0 0;-9.27 11.22;0 0" dur="18.82s" repeatCount="indefinite"/></ellipse>
@@ -425,7 +426,7 @@
 </g></g>
 <g transform="translate(534 200)"><title>Nov 2026: 526 contributions</title><g><animateTransform attributeName="transform" type="rotate" values="-4;4;-4" dur="7.99s" repeatCount="indefinite"/><circle cx="3" cy="4" r="21.47" fill="#021317" opacity=".55" filter="url(#padshadow)"/><path d="M0 0 L21.01 4.4 A21.47 21.47 0 1 0 15.49 14.86 Z" fill="url(#pad)" opacity="1"/><path d="M0 0 L-15.19 -8.01" stroke="#8fd19a" stroke-opacity=".35" stroke-width=".8"/>
 </g></g>
-<g transform="translate(262 134)"><title>Dec 2026: 152 contributions</title><g><animateTransform attributeName="transform" type="rotate" values="-4;4;-4" dur="6.25s" repeatCount="indefinite"/><circle cx="3" cy="4" r="15.7" fill="#021317" opacity=".55" filter="url(#padshadow)"/><path d="M0 0 L-5.43 14.73 A15.7 15.7 0 1 0 -12.41 9.62 Z" fill="url(#pad)" opacity="1"/><path d="M0 0 L7.43 -10.13" stroke="#8fd19a" stroke-opacity=".35" stroke-width=".8"/>
+<g transform="translate(262 134)"><title>Dec 2026: 185 contributions</title><g><animateTransform attributeName="transform" type="rotate" values="-4;4;-4" dur="6.25s" repeatCount="indefinite"/><circle cx="3" cy="4" r="16.39" fill="#021317" opacity=".55" filter="url(#padshadow)"/><path d="M0 0 L-5.67 15.38 A16.39 16.39 0 1 0 -12.96 10.04 Z" fill="url(#pad)" opacity="1"/><path d="M0 0 L7.75 -10.58" stroke="#8fd19a" stroke-opacity=".35" stroke-width=".8"/>
 </g></g>
 <ellipse cx="316.62" cy="100.76" rx="2" ry="1.3" fill="none" stroke="#d8fbff" stroke-width="1.2" opacity="0"><animate attributeName="rx" values="2;34" dur="3.58s" begin="-1.68s" repeatCount="indefinite"/><animate attributeName="ry" values="1.3;20" dur="3.58s" begin="-1.68s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="3.58s" begin="-1.68s" repeatCount="indefinite"/></ellipse>
 <ellipse cx="316.62" cy="100.76" rx="2" ry="1.3" fill="none" stroke="#d8fbff" stroke-width="1.2" opacity="0"><animate attributeName="rx" values="2;34" dur="3.58s" begin="-2.38s" repeatCount="indefinite"/><animate attributeName="ry" values="1.3;20" dur="3.58s" begin="-2.38s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="3.58s" begin="-2.38s" repeatCount="indefinite"/></ellipse>
@@ -433,6 +434,8 @@
 <ellipse cx="374.92" cy="133.42" rx="2" ry="1.3" fill="none" stroke="#d8fbff" stroke-width="1.2" opacity="0"><animate attributeName="rx" values="2;34" dur="4.38s" begin="-0.87s" repeatCount="indefinite"/><animate attributeName="ry" values="1.3;20" dur="4.38s" begin="-0.87s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="4.38s" begin="-0.87s" repeatCount="indefinite"/></ellipse>
 <ellipse cx="510.46" cy="101.7" rx="2" ry="1.3" fill="none" stroke="#d8fbff" stroke-width="1.2" opacity="0"><animate attributeName="rx" values="2;34" dur="3.99s" begin="-3.37s" repeatCount="indefinite"/><animate attributeName="ry" values="1.3;20" dur="3.99s" begin="-3.37s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="3.99s" begin="-3.37s" repeatCount="indefinite"/></ellipse>
 <ellipse cx="510.46" cy="101.7" rx="2" ry="1.3" fill="none" stroke="#d8fbff" stroke-width="1.2" opacity="0"><animate attributeName="rx" values="2;34" dur="3.99s" begin="-4.07s" repeatCount="indefinite"/><animate attributeName="ry" values="1.3;20" dur="3.99s" begin="-4.07s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="3.99s" begin="-4.07s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="107.45" cy="100.99" rx="2" ry="1.3" fill="none" stroke="#d8fbff" stroke-width="1.2" opacity="0"><animate attributeName="rx" values="2;34" dur="3.31s" begin="-2.98s" repeatCount="indefinite"/><animate attributeName="ry" values="1.3;20" dur="3.31s" begin="-2.98s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="3.31s" begin="-2.98s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="107.45" cy="100.99" rx="2" ry="1.3" fill="none" stroke="#d8fbff" stroke-width="1.2" opacity="0"><animate attributeName="rx" values="2;34" dur="3.31s" begin="-3.68s" repeatCount="indefinite"/><animate attributeName="ry" values="1.3;20" dur="3.31s" begin="-3.68s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="3.31s" begin="-3.68s" repeatCount="indefinite"/></ellipse>
 </g>
 <rect x="14" y="14" width="600" height="292" rx="26" fill="none" stroke="#2b3a3f" stroke-width="3"/>
 <rect x="18" y="18" width="592" height="284" rx="22" fill="none" stroke="#9fe7f0" stroke-opacity=".08"/>
@@ -471,13 +474,13 @@
 <text x="742.0" y="249" fill="#5b6a70" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">W</text>
 <rect x="762" y="221.2" width="26" height="14.8" rx="3" fill="#1f6f43"><title>Thu: 353 contributions</title></rect>
 <text x="775.0" y="249" fill="#5b6a70" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">T</text>
-<rect x="795" y="208.6" width="26" height="27.4" rx="3" fill="#1f6f43"><title>Fri: 654 contributions</title></rect>
+<rect x="795" y="208.5" width="26" height="27.5" rx="3" fill="#1f6f43"><title>Fri: 655 contributions</title></rect>
 <text x="808.0" y="249" fill="#5b6a70" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">F</text>
-<rect x="828" y="218.8" width="26" height="17.2" rx="3" fill="#1f6f43"><title>Sat: 410 contributions</title></rect>
+<rect x="828" y="217.5" width="26" height="18.5" rx="3" fill="#1f6f43"><title>Sat: 442 contributions</title></rect>
 <text x="841.0" y="249" fill="#5b6a70" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" text-anchor="middle">S</text>
-<text x="630" y="274" fill="#f0dfbd" font-size="17" font-weight="700">3,132</text>
+<text x="630" y="274" fill="#f0dfbd" font-size="17" font-weight="700">3,165</text>
 <text x="630" y="289" fill="#7d8b91" font-size="10">this year</text>
-<text x="711.33" y="274" fill="#f0dfbd" font-size="17" font-weight="700">106</text>
+<text x="711.33" y="274" fill="#f0dfbd" font-size="17" font-weight="700">139</text>
 <text x="711.33" y="289" fill="#7d8b91" font-size="10">last 7 days</text>
 <text x="792.67" y="274" fill="#f0dfbd" font-size="17" font-weight="700">Oct</text>
 <text x="792.67" y="289" fill="#7d8b91" font-size="10">best month</text>
